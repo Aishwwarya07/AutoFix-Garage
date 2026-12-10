@@ -1,2 +1,7 @@
 node_modules/
 autofix.db
+
+# BHASHA AI secrets and Python cache
+BHASHA-AI/backend/.env
+BHASHA-AI/backend/app/__pycache__/
+*.py[cod]
